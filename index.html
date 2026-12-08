@@ -4,47 +4,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PartyFinder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
 </head>
 
 <body>
     <header>
+        <div class="logo">
+            <img src="foto/logo.png" alt="PartyFinder Logo" class="logo-img">
+            <h1>PARTY FINDER </h1>
+        </div>
         <nav>
         
-                <a href="#">Home</a>
-                <a href="#">Events</a>
-                <a href="#">About</a>
-                <a href="#">Logini</a>
+            
+                <a href="index.html">Home</a>
+                <a href="events.html">Events</a>
+                <a href="about.html">About</a>
+                <a href="login.html">Login</a>
             
         </nav>
+        <img src = "foto/home.jpg" alt = "home" class = "home-img">
     </header>
 
     <main>
         <section class="hero">
-            <h1>Find Your Next Party</h1>
-            <p>Discover the best parties and events happening around you!</p>
-
-            <input type="text" placeholder="Search for parties...">
-            <button>Search</button>
+            <div class="hero-content">
+                <h1>Welcome to PartyFinder</h1>
+                <p>Your ultimate guide to the hottest parties and events in town!</p>
+                <a href="events.html" class="btn">Explore Events</a>
+            </div>
         </section>
 
-        <section class="events">
-            <h2>Upcoming Events</h2>
+           <section class="explore-filters">
 
-            
-                <div class="event">
-                    <h3>Campus Party</h3>
-                    <p>Location: Prishtina</p>
-                    <p>Date: December 15, 2026</p>
-                    <button>View Details</button>
+           <div class="search-bar">
+        <input type="text" placeholder="Search by city...">
+           </div>
+    </section>
+
+
+                <section class="events-section">
+
+            <div class="event-group">
+
+                <h2 class="section-title">
+                    <span class="yellow">⚡</span> Live Events
+                </h2>
+
+                <div class="event-card">
+
+                    <div class="event-info">
+                        <img src="foto/sunnyhill.png" alt="Sunny Hill" class="event-img">
+
+                        <h3>Sunny Hill</h3>
+                        <p>📍 Prishtinë</p>
+                        <p>Jul, 2 • 18:00</p>
+                        <button>View Details</button>
+
+                    </div>
+
                 </div>
-                <div class="event">
-                    <h3>Night Vibes</h3>
-                    <p>Location: Prishtina</p>
-                    <p>Date: December 20, 2027</p>
-                    <button>View Details</button>
-                </div>
-        
-        </section>
+                <div class="event-card">
+
+                  <div class="event-info">
+
+                        <h3>Festivali Vere n'Dimer</h3>
+                        <p>📍 Prishtinë</p>
+                        <p>Thur, Dec 3 • 21:00</p>
+                        <button>View Details</button>
+                    </div>
+                   </div>
+
+
+
+            </div>
+                </section>
     </main>
 
     <footer>    
