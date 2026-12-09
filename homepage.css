@@ -253,3 +253,76 @@ nav a:hover {
     opacity: 0.9;
     transform: scale(1.02);
 }
+.footer{
+    width: 100%;
+    max-width: 1340px;
+    margin: 50px auto 25px auto;
+    height: 95px;
+    background-color: rgba(8, 5, 20, 0.85);
+    border: 1px solid #30203e;
+    border-radius: 35px;
+    padding: 0 50px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 0 20px rgba(139, 40, 255, 0.15);
+}
+
+.footer-logo {
+   display: flex;
+   align-items: center;
+   gap: 15px;
+}
+
+.footer-logo img{
+    height: 60px;
+    width: auto;
+}
+.footer-logo h1{
+    font-size: 20px;
+    color: white;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: 900;
+    text-shadow: 0 0 10px rgba(192, 38, 255, 0.6);
+}
+
+.footer-divider {
+    width: 2px;
+    height: 36px;
+    background-color: #30203e;
+    border-radius: 2px;
+}
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.footer-socials a {
+    font-size: 26px;
+    transition: transform 0.3s ease;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    border-bottom: none;
+    outline: none;
+    
+}
+
+.footer-socials a:hover {
+    transform: scale(1.15);
+}
+.footer-socials a .fa-facebook-f {
+    color: #c026f0;
+}
+
+.footer-socials a .fa-twitter {
+    color: #c026f0;
+}
+
+.footer-socials a .fa-instagram {
+    color: #c026f0;
+}
