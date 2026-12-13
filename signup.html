@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Sign Up | Party Finder</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a class="brand" href="index.html">
+            <img src="foto/logo.png" alt="Party Finder Logo" class="brand-logo">
+            <span>PARTY FINDER</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="about.html">About</a>
+            <a href="login.html" class="nav-login">Log In</a>
+            <a href="signup.html" class="nav-signup active">Sign Up</a>
+        </nav>
+
+    </header>
+
+
+    <!-- BACKGROUND PHOTO + SIGN UP CARD -->
+    <section class="auth-hero">
+
+        <img src="foto/home.jpg" alt="Party Finder Party" class="home-img">
+
+        <main class="auth-wrap">
+
+            <section class="auth-card signup-card">
+
+                <img src="foto/logo.png" alt="Party Finder Logo" class="card-logo">
+
+                <h1>Create <span>Account</span></h1>
+
+                <p class="intro">
+                    Join Party Finder and never miss a party! 🎉
+                </p>
+
+
+                <form id="signupForm">
+
+                    <!-- FULL NAME -->
+                    <div class="input-wrap">
+                        <span class="field-icon">♟</span>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Full Name"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="input-wrap">
+                        <span class="field-icon">✉</span>
+
+                        <input
+                            type="email"
+                            id="signupEmail"
+                            placeholder="Email Address"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- PASSWORD -->
+                    <div class="input-wrap">
+                        <span class="field-icon">♙</span>
+
+                        <input
+                            type="password"
+                            id="signupPassword"
+                            placeholder="Password"
+                            minlength="6"
+                            required
+                        >
+
+                        <button
+                            class="show-password"
+                            type="button"
+                            data-target="signupPassword"
+                            aria-label="Show password">
+                            ◉
+                        </button>
+                    </div>
+
+
+                    <!-- CONFIRM PASSWORD -->
+                    <div class="input-wrap">
+                        <span class="field-icon">♙</span>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm Password"
+                            minlength="6"
+                            required
+                        >
+
+                        <button
+                            class="show-password"
+                            type="button"
+                            data-target="confirmPassword"
+                            aria-label="Show password">
+                            ◉
+                        </button>
+                    </div>
+
+
+                    <p class="message" id="signupMessage"></p>
+
+
+                    <!-- SIGN UP BUTTON -->
+                    <button class="main-button" type="submit">
+                        Sign Up <span>→</span>
+                    </button>
+
+                </form>
+
+
+                <!-- DIVIDER -->
+                <div class="or-divider">
+                    <span></span>
+                    or
+                    <span></span>
+                </div>
+
+
+                <!-- LOGIN LINK -->
+                <p class="switch-text">
+                    Already have an account?
+                    <a href="login.html">Log In</a>
+                </p>
+
+            </section>
+
+        </main>
+
+    </section>
+
+    <footer class="footer">
+       
+        <div class="footer-logo">
+            <img src="foto/logo2.png" alt="PartyFinder Logo" class="footer-logo-img">
+            <h1>PARTY FINDER</h1>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-socials">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+        
+        <div class="footer-divider"></div>
+        
+        <div class="footer-copy">
+        © 2026 PartyFinder. All rights reserved.
+    </div>
+
+    </footer>
+
+
+
+    <script src="auth.js"></script>
+
+</body>
+</html>
